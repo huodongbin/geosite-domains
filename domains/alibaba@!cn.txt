@@ -9,8 +9,6 @@ alipaymo.com
 tmall.hk
 tmall.ru
 fliggy.hk
-youku.tv
-youkuplay.com
 alibabacloud.co.in
 alibabacloud.com
 alibabacloud.com.au
@@ -18,6 +16,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 ap-southeast-1.aliyuncs.com
 cn-hongkong.aliyuncs.com
@@ -36,3 +35,5 @@ oss-eu-west-1.aliyuncs.com
 oss-me-east-1.aliyuncs.com
 oss-us-east-1.aliyuncs.com
 oss-us-west-1.aliyuncs.com
+youku.tv
+youkuplay.com
