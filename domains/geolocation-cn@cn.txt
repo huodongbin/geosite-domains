@@ -17,11 +17,6 @@ ntp2.tencent.com
 ntp3.tencent.com
 ntp4.tencent.com
 ntp5.tencent.com
-4008-517-517.cn
-mcd.cn
-mcdchina.net
-mcdonalds.com.cn
-starbucks.com.cn
 cf-china.info
 cf-ns.com
 cf-ns.net
@@ -71,3 +66,8 @@ cn.pool.ntp.org
 ntp.neu.edu.cn
 ntp.ntsc.ac.cn
 ntp.org.cn
+4008-517-517.cn
+mcd.cn
+mcdchina.net
+mcdonalds.com.cn
+starbucks.com.cn
