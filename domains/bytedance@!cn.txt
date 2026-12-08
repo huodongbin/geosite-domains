@@ -12,6 +12,13 @@ ibytedtos.com
 ibyteimg.com
 capcut.com
 capcutcdn-us.com
+coze.com
+marscode.com
+trae.ai
+cici.com
+ciciai.com
+ciciaicdn.com
+dola.com
 bytedapm.com
 muscdn.com
 musical.ly
@@ -46,10 +53,3 @@ tiktokcdn.com.edgesuite.net
 tiktokv.com.edgekey.net
 tiktokv.com.edgesuite.net
 analytics.tiktok.com
-coze.com
-marscode.com
-trae.ai
-cici.com
-ciciai.com
-ciciaicdn.com
-dola.com
