@@ -11,9 +11,9 @@ cdn-cn1.apple-mapkit.com
 cdn-cn2.apple-mapkit.com
 cdn-cn3.apple-mapkit.com
 cdn-cn4.apple-mapkit.com
+cdn.ampproject.org
 download.visualstudio.microsoft.com
 vscode.download.prss.microsoft.com
-cdn.ampproject.org
 jetbrains.com.cn
 cdn.jetbrains.com
 researchkit.cn
