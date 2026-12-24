@@ -17,8 +17,8 @@ report.ap.yandex-net.ru
 adfox.ru
 adfox.yandex.ru
 admetrica.ru
-ads.yandex
 ads.yandex.ru
+ads.yandex
 adv.yandex.com
 adv.yandex.ru
 an.yandex.ru

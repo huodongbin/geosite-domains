@@ -7,6 +7,8 @@ sentry.mindbox.ru
 sentry.popmechanic.ru
 botmechanic.io
 ceosummit.ru
+e.mindbox.ru
+g.mindbox.ru
 mind-box.ru
 mindbox-notifications.ru
 mindbox.cloud
@@ -16,7 +18,5 @@ mindbox.site
 mindbox.so
 popmechanic.io
 popmechanic.ru
-summitceo.ru
-e.mindbox.ru
-g.mindbox.ru
 s.mindbox.ru
+summitceo.ru

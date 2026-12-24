@@ -48,7 +48,7 @@ ipw.cn
 myipinfo.cn
 pingip.cn
 seeip.cn
+testipv6.cn
 todetect.cn
 whatip.cn
 whatismyip.com.cn
-testipv6.cn

@@ -2,6 +2,8 @@ avatargarenanow-a.akamaihd.net
 cdngarenanow-a.akamaihd.net
 dlgarenanow-a.akamaihd.net
 dlmobilegarena-a.akamaihd.net
+garena.co.id
+garena.co.th
 garena.com
 garena.live
 garena.my
@@ -12,5 +14,3 @@ garena.tw
 garena.vn
 garenanow.com
 seagroup.com
-garena.co.id
-garena.co.th

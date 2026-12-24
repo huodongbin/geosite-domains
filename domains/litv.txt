@@ -7,5 +7,5 @@ ntdofifreepc-tgc.cdn.hinet.net
 ntdofifreetv-tgc.cdn.hinet.net
 ntdofifreevcpc-tgc.cdn.hinet.net
 litv.tv
-ofiii.com
 litvfreepc.akamaized.net
+ofiii.com

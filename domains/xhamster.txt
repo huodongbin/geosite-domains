@@ -1,4 +1,5 @@
 widgets.stripst.com
+collector.xhamster.com
 freexh.blog
 freexh.live
 netxh.blog
@@ -16,4 +17,3 @@ xhcdn.com
 xhnews.live
 xhpingcdn.com
 xhreal5.com
-collector.xhamster.com

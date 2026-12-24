@@ -14,6 +14,7 @@ rtlog3-applog.fqnovel.com
 rtlog5-applog-hl.fqnovel.com
 rtlog5-applog.fqnovel.com
 ad.toutiao.com
+analytics.tiktok.com
 bds.snssdk.com
 byteadverts.com
 csjplatform.com
@@ -41,4 +42,3 @@ pglstatp-toutiao-b.com
 pglstatp-toutiao.com
 sf3-ttcdn-tos.pstatp.com
 shoppingads.cn
-analytics.tiktok.com

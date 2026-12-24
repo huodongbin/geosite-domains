@@ -3,6 +3,6 @@ teamviewer.com.cdn.cloudflare.net
 anydesk.com
 nomachine.com
 rustdesk.com
+teamviewer.cn
 teamviewer.com
 teamviewer.us
-teamviewer.cn
