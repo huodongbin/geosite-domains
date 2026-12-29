@@ -10,7 +10,9 @@ byteglb.com
 byteoversea.com
 byteoversea.net
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 cici.com
 ciciai.com
 ciciaicdn.com
