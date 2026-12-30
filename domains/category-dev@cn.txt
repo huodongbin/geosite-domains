@@ -14,6 +14,7 @@ download.visualstudio.microsoft.com
 firebase-settings.crashlytics.com
 update.crashlytics.com
 vscode.download.prss.microsoft.com
+azurecr.cn
 cdn.jetbrains.com
 jetbrains.com.cn
 microsoftreactor.cn

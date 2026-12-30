@@ -166,6 +166,10 @@ retcode.taobao.com
 rmonitor.qq.com
 s-adashx.ut.youku.com
 sbeacon.sina.com.cn
+segment.com
+segment.io
+segmenthub.com
+segmentify.com
 sentry.d.mi.com
 sentry.d.xiaomi.net
 sentry.music.163.com

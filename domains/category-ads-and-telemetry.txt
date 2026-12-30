@@ -8,6 +8,7 @@ adblogger.vk.com
 adblogger.vk.ru
 adeventtracker.spotify.com
 adfstat.yandex.ru
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
@@ -81,7 +82,6 @@ click.rustore.ru
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 crashlyticsreports-pa.googleapis.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 disney.my.sentry.io
 error-tracking.megamarket.tech
@@ -92,7 +92,6 @@ google-analytics-suite.ozon.ru
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
 informer.yandex.ru
-live.applicationinsights.azure.com
 log-sdk.gifshow.com
 log.strm.yandex.ru
 log3-applog-hl.fqnovel.com
@@ -157,6 +156,8 @@ stats.dev.telega.info
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 t.mail.ru
 target.vk.com
 top-staging.mail.ru
@@ -257,8 +258,10 @@ adpm.app.qq.com
 ads-api-o.api.leiniao.com
 ads-api-t.my7v.com
 ads-api.duolingo.com
+ads-api.tiktok.com
 ads-o.res.leiniao.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads-union.jd.com
 ads-uo.api.leiniao.com
@@ -271,6 +274,7 @@ ads.sber.ru
 ads.service.kugou.com
 ads.sina.com
 ads.sohu.com
+ads.tiktok.com
 ads.trafficjunky.net
 ads.uc.cn
 ads.union.jd.com
@@ -346,6 +350,7 @@ amazon-adsystem.com
 an.yandex.ru
 analytics-alv.google.com
 analytics-data.io
+analytics-sg.tiktok.com
 analytics.163.com
 analytics.cloud.unity3d.com
 analytics.facebook.com
@@ -367,6 +372,7 @@ app-analytics-services.com
 app-measurement-cn.com
 app-measurement.com
 apple.www.letv.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applogcdn.com
@@ -376,6 +382,7 @@ appmetrica.yandex.com
 appmetrica.yandex.net
 appmetrica.yandex.ru
 appmetrica.yango.com
+appsflyer.com
 appsflyersdk.com
 apptracer.ru
 ar.umeng.com
@@ -410,6 +417,7 @@ browser.events.data.msn.com
 bs.yandex.ru
 btrace.qq.com
 bugly.qq.com
+bugsnag.com
 byteadverts.com
 bzclk.baidu.com
 c-adash.m.taobao.com
@@ -467,6 +475,7 @@ data.mistat.india.xiaomi.com
 data.mistat.intl.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
+datayi.cn
 dc-conf-o.api.leiniao.com
 dc-conf-t.api.leiniao.com
 dc-o.api.leiniao.com
@@ -519,6 +528,7 @@ flurry.com
 fourier.taobao.com
 fout.jp
 fpb.sohu.com
+freshmarketer.com
 g.163.com
 g.click.taobao.com
 g.mindbox.ru
@@ -527,7 +537,10 @@ g3.letv.com
 gdt.qq.com
 gdtimg.com
 gemini.yahoo.com
+getsentry.com
 gia.jd.com
+gio.ren
+giocdn.com
 gmossp-sp.jp
 go2.global
 google-analytics-cn.com
@@ -554,6 +567,9 @@ googlevads-cn.com
 gozendata.com
 graph-fallback.instagram.com
 graph.instagram.com
+growin.cn
+growingio.cn
+growingio.com
 gs.amplitude.com
 gs.eu.amplitude.com
 guanggaoad.youku.com
@@ -567,6 +583,7 @@ h2tcbox.baidu.com
 hao123union.baidu.com
 hm.baidu.com
 hmma.baidu.com
+hotjar.com
 hq-tracking.qq.com
 htrace.wetvinfo.com
 hubcloud.com.cn
@@ -590,7 +607,6 @@ imglnkd.com
 imgstat.baidu.com
 imp.go.sohu.com
 impact-ad.jp
-in.applicationinsights.azure.com
 inner-active.mobi
 innovid.com
 insights-collector.gog.com
@@ -638,6 +654,7 @@ lqc006.com
 lstat.youku.com
 lu.sogou.com
 lu.sogoucdn.com
+luckyorange.com
 m-adash.m.taobao.com
 m.aty.sohu.com
 mail-ads.google.com
@@ -675,6 +692,7 @@ monitor.music.qq.com
 monitor.uu.qq.com
 mopub.com
 mountain.zhidao.baidu.com
+mouseflow.com
 mpush.qq.com
 ms.dzen.ru
 ms.vk.com
@@ -778,9 +796,16 @@ sbeacon.sina.com.cn
 sbermarketing.ru
 sclick.baidu.com
 sdkclick.mobile.sina.cn
+segment.com
+segment.io
+segmenthub.com
+segmentify.com
 sensors.umetrip.com.cn
+sentry-cdn.com
 sentry.d.mi.com
 sentry.d.xiaomi.net
+sentry.dev
+sentry.io
 sentry.music.163.com
 serving-sys.com
 sf3-ttcdn-tos.pstatp.com
@@ -802,7 +827,6 @@ ssp.api.tappx.com
 stat.m.jd.com
 stat.y.qq.com
 stat.youku.com
-static.hotjar.com
 static.javhd.com
 static.sensorsdata.cn
 statis.api.3g.youku.com

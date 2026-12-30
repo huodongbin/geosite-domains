@@ -7,6 +7,9 @@ roovza.launches.appsflyersdk.com
 roovza.skadsdk.appsflyersdk.com
 upos-hz-mirrorakam.akamaized.net
 wetv.qq.com
+ads-api.tiktok.com
+ads-sg.tiktok.com
+ads.tiktok.com
 ae-ad-1.myhuaweicloud.com
 ae-rus.net
 aedns.ru
@@ -63,6 +66,7 @@ aliexpress.ru
 alihealth.hk
 alipay.hk
 alipaymo.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 anker-in.com
 anker.com

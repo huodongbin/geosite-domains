@@ -1,3 +1,5 @@
+stats.wordpress.com
+stats.wp.com
 videopress.com
 w.org
 wordcamp.org
