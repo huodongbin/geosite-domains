@@ -461,6 +461,7 @@ blubrry.com
 bluearchive-cn.com
 bluearchive.jp
 blz-contentstack.com
+blzstatic.com
 bnxz.net
 bohemia.net
 boombeach.com

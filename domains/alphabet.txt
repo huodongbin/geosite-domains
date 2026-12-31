@@ -134,6 +134,7 @@ adgoogle.net
 admeld.com
 admob.com
 ads.youtube.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -588,6 +589,7 @@ googleearth.com
 googlefiber.com
 googlefiber.net
 googlefinland.com
+googlegroups.com
 googlemail.com
 googlemaps.com
 googlepagecreator.com
