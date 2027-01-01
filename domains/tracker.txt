@@ -163,7 +163,6 @@ torrentsmd.com
 totheglory.im
 tr.abiir.top
 tr.abir.ga
-tr.btube3.com
 tr.nyacat.pw
 tr3.ysagin.top
 tr4ck3r.duckdns.org
@@ -183,6 +182,7 @@ tracker.dler.com
 tracker.dler.org
 tracker.ducks.party
 tracker.edkj.club
+tracker.enitin.xyz
 tracker.evergarden.uk
 tracker.fastpeer.top
 tracker.filemail.com
@@ -191,7 +191,6 @@ tracker.gcrenwp.top
 tracker.gmi.gd
 tracker.ilibr.org
 tracker.internetwarriors.net
-tracker.iperson.xyz
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kagami.blog
@@ -214,6 +213,7 @@ tracker.renfei.net
 tracker.skynetcloud.site
 tracker.skyts.net
 tracker.startwork.cv
+tracker.swarm.vrma.dev
 tracker.t-rb.org
 tracker.theoks.net
 tracker.torrent.eu.org
