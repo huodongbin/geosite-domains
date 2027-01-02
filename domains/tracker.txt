@@ -6,6 +6,7 @@
 52pt.site
 admin.52ywp.com
 animebytes.tv
+announce.augrains.com
 archive.torrentonline.cc
 audiences.me
 avistaz.to
@@ -34,13 +35,13 @@ discover.curiousfacts.blog
 dmhy.best
 dmhy.org
 eastgame.org
-edgev.duckdns.org
 et8.org
 evan.im
 exodus.desync.com
 exoticaz.to
 explodie.org
 filelist.io
+freepbx-saltocasa.ddns.net
 gazellegames.net
 greatposterwall.com
 haidan.video
@@ -65,7 +66,6 @@ hdzone.me
 hhan.club
 hhanclub.net
 hhanclub.top
-hidden.torrentonline.cc
 hitpt.com
 ht.therarbg.to
 hudbt.hust.edu.cn
@@ -172,6 +172,7 @@ tracker.23794.top
 tracker.2550505.my
 tracker.7471.top
 tracker.aburaya.live
+tracker.augrains.com
 tracker.bittor.pw
 tracker.bluefrog.pw
 tracker.bunk.im
@@ -191,6 +192,7 @@ tracker.gcrenwp.top
 tracker.gmi.gd
 tracker.ilibr.org
 tracker.internetwarriors.net
+tracker.iperson.xyz
 tracker.ixuexi.click
 tracker.jdx3.org
 tracker.kagami.blog
@@ -235,6 +237,7 @@ tracker4.itzmx.com
 ubits.club
 uhdbits.org
 ultrahd.net
+utracker.pbh-btn.com
 whybother.torrentonline.cc
 wintersakura.net
 www.wareztorrent.com
